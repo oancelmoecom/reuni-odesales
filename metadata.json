@@ -1,0 +1,6 @@
+{
+  "name": "SALES CONTROL",
+  "description": "Sistema executivo de gestão de reuniões, previsão e confirmação de vendas, agenda sincronizada e controle de faturamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
